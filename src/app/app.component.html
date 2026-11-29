@@ -1,0 +1,17 @@
+<main>
+  <h1>Message Display</h1>
+  <p>Enter a message below and display it on the page.</p>
+
+  <form (ngSubmit)="displayMessage(messageInput.value)">
+    <label for="message-input">Message to Display</label>
+    <input
+      #messageInput
+      id="message-input"
+      name="message"
+      type="text"
+    />
+    <button type="submit">Display Message</button>
+  </form>
+
+  <h2 aria-live="polite">{{ displayedMessage }}</h2>
+</main>
